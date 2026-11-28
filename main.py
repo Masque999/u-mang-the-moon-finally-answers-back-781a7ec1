@@ -1,8 +1,9 @@
-LINE = "You wished on me for centuries, and tonight I answer: yes, the howling helps, the promises are noted, and the cheese is a lie."
+LINE = "You wished on me for centuries, and tonight I answer back: yes, I heard every wish — even the ones you only thought."
 
 # The entry must be one line of 1 to 240 characters.
 assert 1 <= len(LINE) <= 240, f"line is {len(LINE)} chars"
 assert "\n" not in LINE
+assert "answer" in LINE.lower(), "the line must be the moon answering back"
 
 import os
 
