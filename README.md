@@ -4,8 +4,14 @@
 
 # The Moon Finally Answers Back
 
-One line, 1 to 240 characters, in the voice of the Moon replying at last to the wishes, howls and late-night promises of everyone staring up at it.
+Every night for centuries, people wished on the moon. Tonight it talks back.
 
-Entry: `You wished on me for centuries, and tonight I answer: yes, the howling helps, the promises are noted, and the cheese is a lie.`
+The line: `You wished on me for centuries, and tonight I answer back: yes, I heard every wish — even the ones you only thought.`
 
-Run: `python3 main.py` (writes the sentence to `/output/entry.txt`).
+It is the moon speaking, not a narrator: first person, a little weary, a little fond.
+
+Run it with `python3 main.py`; the sentence lands in `/output/entry.txt`, or `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+The script reads the file back after writing and fails loudly if a single character differs.
+
+Built for the [make.fun bounty](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1).
